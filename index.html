@@ -105,9 +105,9 @@
     <p>This destination contains adult content intended strictly for viewers aged 18 and older.</p>
 
     <a
-      id="smartlink-cta"
+      id="offer-cta"
       class="cta-btn"
-      href="https://www.pumpkingonsky.wiki/?sl=6178743-d9567"
+      href="https://www.frictionstrange.wiki/click?offer_id=39551&pub_id=300081"
       rel="nofollow noopener"
     >
       Yes, I am 18+ — Continue &rarr;
@@ -124,7 +124,7 @@
       const site = (params.get("site") || "").trim();
       const clickid = (params.get("clickid") || "").trim();
 
-      const baseUrl = "https://www.pumpkingonsky.wiki/?sl=6178743-d9567";
+      const baseUrl = "https://www.frictionstrange.wiki/click?offer_id=39551&pub_id=300081";
       const query = new URLSearchParams({
         pub_click_id: clickid,
         site: site,
@@ -132,7 +132,7 @@
       });
 
       const finalUrl = `${baseUrl}&${query.toString()}`;
-      const cta = document.getElementById("smartlink-cta");
+      const cta = document.getElementById("offer-cta");
       if (cta) {
         cta.href = finalUrl;
       }
