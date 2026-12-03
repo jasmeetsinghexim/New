@@ -149,8 +149,7 @@
       </div>
     </div>
 
-    <!-- BeMob Click URL -->
-    <a href="https://n2nt4.bemobtrcks.com/click" class="cta-btn">I AM 18+ — CONTINUE &rarr;</a>
+    <a id="cta-link" href="https://n2nt4.bemobtrcks.com/click" class="cta-btn">I AM 18+ — CONTINUE &rarr;</a>
 
     <a href="https://www.google.com" class="exit-link">Under 18 — Exit Page</a>
 
@@ -158,5 +157,16 @@
       By clicking Continue, you verify that you are 18+ years old and consent to viewing adult-oriented dating profiles.
     </div>
   </div>
+
+  <script>
+    (function () {
+      var baseClickUrl = "https://n2nt4.bemobtrcks.com/click";
+      var search = window.location.search;
+      var cta = document.getElementById("cta-link");
+      if (cta && search) {
+        cta.href = baseClickUrl + search;
+      }
+    })();
+  </script>
 </body>
 </html>
