@@ -2,141 +2,161 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>18+ Age Verification — Continue</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>18+ Member Access</title>
   <style>
-    :root {
-      --bg: #0e0e12;
-      --card: #181820;
-      --text: #f5f5f7;
-      --muted: #a1a1aa;
-      --accent: #ff2e63;
-      --accent-hover: #e02454;
-      --border: #2c2c38;
-    }
-
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
-
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at top, #1f1624 0%, var(--bg) 65%);
-      color: var(--text);
+      background: radial-gradient(circle at top, #23172e 0%, #0d0a12 100%);
+      color: #ffffff;
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      padding: 16px;
     }
-
     .card {
       width: 100%;
-      max-width: 420px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 22px;
+      max-width: 410px;
+      background: rgba(29, 22, 40, 0.96);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 26px 22px;
       text-align: center;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
     }
-
-    .badge {
-      display: inline-block;
-      background: rgba(255, 46, 99, 0.16);
-      color: #ff6b91;
-      border: 1px solid rgba(255, 46, 99, 0.35);
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(34, 197, 94, 0.14);
+      color: #4ade80;
+      border: 1px solid rgba(74, 222, 128, 0.3);
+      font-size: 12px;
       font-weight: 700;
-      font-size: 13px;
-      letter-spacing: 0.6px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
       padding: 5px 12px;
       border-radius: 999px;
       margin-bottom: 16px;
     }
-
+    .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+    }
     h1 {
-      font-size: 24px;
-      line-height: 1.25;
-      margin-bottom: 12px;
+      font-size: 23px;
+      line-height: 1.28;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: #ffffff;
     }
-
-    p {
-      font-size: 15px;
+    .sub {
+      font-size: 14.5px;
       line-height: 1.5;
-      color: var(--muted);
-      margin-bottom: 24px;
+      color: #c8c0d6;
+      margin-bottom: 20px;
     }
-
+    .rules {
+      text-align: left;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      font-size: 14px;
+      color: #e8e2f2;
+    }
+    .rules-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+    .rules-item:last-child {
+      margin-bottom: 0;
+    }
+    .check {
+      color: #ff4f7b;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
     .cta-btn {
       display: block;
       width: 100%;
-      background: var(--accent);
+      padding: 16px 20px;
+      background: linear-gradient(135deg, #ff2e63 0%, #ff5e3a 100%);
       color: #ffffff;
       text-decoration: none;
       font-size: 17px;
-      font-weight: 700;
-      padding: 16px 20px;
+      font-weight: 800;
       border-radius: 12px;
-      transition: background-color 0.2s ease, transform 0.12s ease;
+      letter-spacing: 0.3px;
+      box-shadow: 0 8px 22px rgba(255, 46, 99, 0.4);
+      transition: transform 0.12s ease, opacity 0.12s ease;
     }
-
-    .cta-btn:hover {
-      background: var(--accent-hover);
-    }
-
     .cta-btn:active {
-      transform: scale(0.99);
+      transform: scale(0.98);
+      opacity: 0.92;
     }
-
-    .notice {
+    .exit-link {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 13px;
+      color: #8f869e;
+      text-decoration: none;
+    }
+    .legal {
       margin-top: 18px;
-      font-size: 12px;
-      color: #7c7c8a;
+      font-size: 11px;
       line-height: 1.4;
+      color: #776f85;
     }
   </style>
 </head>
 <body>
-  <main class="card">
-    <div class="badge">ADULTS ONLY — 18+</div>
-    <h1>Confirm Your Age to Continue</h1>
-    <p>This destination contains adult content intended strictly for viewers aged 18 and older.</p>
-
-    <a
-      id="offer-cta"
-      class="cta-btn"
-      href="https://www.frictionstrange.wiki/click?offer_id=39551&pub_id=300081"
-      rel="nofollow noopener"
-    >
-      Yes, I am 18+ — Continue &rarr;
-    </a>
-
-    <div class="notice">
-      By continuing, you confirm you meet the legal age requirement in your location.
+  <div class="card">
+    <div class="status-pill">
+      <span class="pulse"></span>
+      <span>18+ Private Community</span>
     </div>
-  </main>
 
-  <script>
-    (function () {
-      const params = new URLSearchParams(window.location.search);
-      const site = (params.get("site") || "").trim();
-      const clickid = (params.get("clickid") || "").trim();
+    <h1>Confirm Your Age to View Local Singles Online Now</h1>
+    <p class="sub">
+      Please confirm you are at least 18 years old and agree to keep member profiles private before entering.
+    </p>
 
-      const baseUrl = "https://www.frictionstrange.wiki/click?offer_id=39551&pub_id=300081";
-      const query = new URLSearchParams({
-        pub_click_id: clickid,
-        site: site,
-        pub_sub_id: site
-      });
+    <div class="rules">
+      <div class="rules-item">
+        <span class="check">&#10003;</span>
+        <span>You must be 18+ years of age to view member photos</span>
+      </div>
+      <div class="rules-item">
+        <span class="check">&#10003;</span>
+        <span>Respect member privacy and keep all chats discreet</span>
+      </div>
+      <div class="rules-item">
+        <span class="check">&#10003;</span>
+        <span>Free instant signup — active members in your area</span>
+      </div>
+    </div>
 
-      const finalUrl = `${baseUrl}&${query.toString()}`;
-      const cta = document.getElementById("offer-cta");
-      if (cta) {
-        cta.href = finalUrl;
-      }
-    })();
-  </script>
+    <!-- BeMob Click URL -->
+    <a href="https://n2nt4.bemobtrcks.com/click" class="cta-btn">I AM 18+ — CONTINUE &rarr;</a>
+
+    <a href="https://www.google.com" class="exit-link">Under 18 — Exit Page</a>
+
+    <div class="legal">
+      By clicking Continue, you verify that you are 18+ years old and consent to viewing adult-oriented dating profiles.
+    </div>
+  </div>
 </body>
 </html>
