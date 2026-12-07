@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Brazzers Official Access — Age Verification</title>
+  <title>Brazzers Official Access &mdash; Age Verification</title>
   <style>
     * {
       box-sizing: border-box;
@@ -126,22 +126,11 @@
       <div><span class="check">&#10003;</span>New Exclusive Releases Added Weekly</div>
       <div><span class="check">&#10003;</span>Instant Desktop, Mobile &amp; Tablet Access</div>
     </div>
-    <!-- Replace YOUR_BEMOB_CLICK_URL below with your exact BeMob Click URL -->
-    <a class="cta-btn" id="ctaLink" href="YOUR_BEMOB_CLICK_URL">I Am 18+ &mdash; Continue to Brazzers &rarr;</a>
+    <!-- Replace https://YOUR-BEMOB-DOMAIN/click with your exact BeMob Click URL -->
+    <a class="cta-btn" href="https://YOUR-BEMOB-DOMAIN/click" rel="nofollow">I Am 18+ &mdash; Continue to Brazzers &rarr;</a>
     <div class="disclaimer">
       By clicking above, you confirm that you are at least 18 years of age (or the age of majority in your jurisdiction) and consent to view adult content.
     </div>
   </main>
-
-  <script>
-    (function () {
-      var cta = document.getElementById("ctaLink");
-      if (!cta || !window.location.search) return;
-      var href = cta.getAttribute("href");
-      if (!href || href === "YOUR_BEMOB_CLICK_URL") return;
-      var sep = href.indexOf("?") === -1 ? "?" : "&";
-      cta.setAttribute("href", href + sep + window.location.search.substring(1));
-    })();
-  </script>
 </body>
 </html>
